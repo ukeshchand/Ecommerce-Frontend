@@ -2,7 +2,7 @@
 
 export const API_URL = (import.meta.env.VITE_API_URL || 'https://shop.nexteratech.com.np/api/v1').replace(/\/+$/, '');
 
-const LEGACY_ASSET_ORIGIN = /^http:\/\/localhost:5000(?=\/)/i;
+const LEGACY_ASSET_ORIGIN = /^https?:\/\/(?:localhost|127\.0\.0\.1):5000(?=\/)/i;
 const ASSET_ORIGIN = (() => {
   try { return new URL(API_URL).origin; } catch { return 'https://shop.nexteratech.com.np'; }
 })();

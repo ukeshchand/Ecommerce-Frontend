@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-﻿# Labung Agro & Cold Store: storefront and admin frontend
+# Labung Agro & Cold Store: storefront and admin frontend
 
 React single-page app for the store's customers and its admin team. It talks only to the backend REST API at `/api/v1`, as described in the Frontend API Guide.
 
@@ -108,14 +107,11 @@ Moving to `HttpOnly`, `Secure`, `SameSite` cookies would require backend changes
 - **Limits:** at most 10 addresses per customer, 10 images per product, and a page size of 100.
 - **Forms:** input is validated on the client, and server `VALIDATION_ERROR` details are mapped onto the matching fields. Submit buttons are disabled while a request runs, which prevents double submits.
 
-## Related folders
+## Notes
 
-- `server/` contains an **older Express backend** from an earlier version of this project, using `/api` routes, kg pricing and online payment gateways. The current frontend **does not use it**. It was left untouched, and it can be removed once the new backend is confirmed as the only API.
-- `src/pages/FarmPage.jsx` and `src/pages/QualityPage.jsx` are static marketing pages (`/our-farm`, `/quality-hygiene`) kept from the earlier site. Their copy is hard-coded, not loaded from the API.
+- The backend is maintained in a separate repository; this project only consumes its REST API at `/api/v1`.
+- `src/pages/FarmPage.jsx` and `src/pages/QualityPage.jsx` are static marketing pages (`/our-farm`, `/quality-hygiene`) whose copy is hard-coded, not loaded from the API.
 
 ## Testing status
 
-This frontend passes `eslint` and `vite build`. **It has not yet been tested against a running backend**, because the API was not reachable during development. Follow the live verification list in [docs/API_INTEGRATION_CHECKLIST.md](docs/API_INTEGRATION_CHECKLIST.md) before release.
-=======
-# Ecommerce-Frontend
->>>>>>> 1280520d97c6a0a0a5ca6eb9bf881023d78b03fc
+This frontend passes `eslint` and `vite build`. Follow the live verification list in [docs/API_INTEGRATION_CHECKLIST.md](docs/API_INTEGRATION_CHECKLIST.md) before release.
