@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# Labung Agro & Cold Store: storefront and admin frontend
 
 React single-page app for the store's customers and its admin team. It talks only to the backend REST API at `/api/v1`, as described in the Frontend API Guide.
@@ -115,3 +116,6 @@ Moving to `HttpOnly`, `Secure`, `SameSite` cookies would require backend changes
 ## Testing status
 
 This frontend passes `eslint` and `vite build`. **It has not yet been tested against a running backend**, because the API was not reachable during development. Follow the live verification list in [docs/API_INTEGRATION_CHECKLIST.md](docs/API_INTEGRATION_CHECKLIST.md) before release.
+=======
+# Ecommerce-Frontend
+>>>>>>> 1280520d97c6a0a0a5ca6eb9bf881023d78b03fc
